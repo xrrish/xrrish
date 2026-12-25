@@ -7,11 +7,13 @@
 
 I'm the main contributor to ten internal web apps at Yukum Medical Centre, a hospital in Lampung. Staff use seven of them every day. They are built with Laravel, Livewire and PostgreSQL using AI-assisted development. That code belongs to the hospital, so it isn't here.
 
-Below are previews of my own work: an AI chatbot, my website, and the games I make in the evenings. They are personal projects, so the source code is private.
+Below are previews of my own work: a booking site for a nail studio, a news site, an AI chatbot, my website, and the games I make in the evenings. They are personal projects, so the source code is private.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-selected-work-dark.svg"><img src="assets/h-selected-work-light.svg" alt="Selected work"></picture></h3>
 
 <p align="center">
+  <a href="https://github.com/xrrish/liore-nails"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/liore-nails-dark.jpg"><img src="assets/liore-nails-light.jpg" width="49%" alt="Lioré Nails: Booking for a nail studio, with a virtual try-on"></picture></a>
+  <a href="https://github.com/xrrish/trenmeter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trenmeter-dark.jpg"><img src="assets/trenmeter-light.jpg" width="49%" alt="Trenmeter: Indonesian tech and business news, scored by impact"></picture></a>
   <a href="https://github.com/xrrish/harbor-dental-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/harbor-dental-chatbot-dark.jpg"><img src="assets/harbor-dental-chatbot-light.jpg" width="49%" alt="Harbor Dental chatbot: Answers from the clinic’s own information, with sources"></picture></a>
   <a href="https://github.com/xrrish/harislabs.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/harislabs.site-dark.jpg"><img src="assets/harislabs.site-light.jpg" width="49%" alt="harislabs.site: My portfolio, with a ship woven from threads you can touch"></picture></a>
   <a href="https://github.com/xrrish/kelir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kelir-dark.jpg"><img src="assets/kelir-light.jpg" width="49%" alt="Kelir: A rhythm platformer on both sides of a shadow puppet screen"></picture></a>
@@ -19,8 +21,6 @@ Below are previews of my own work: an AI chatbot, my website, and the games I ma
   <a href="https://github.com/xrrish/warung-tengah-malam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/warung-tengah-malam-dark.jpg"><img src="assets/warung-tengah-malam-light.jpg" width="49%" alt="Warung Tengah Malam: Mind a coffee stall at night. Not every customer is alive"></picture></a>
   <a href="https://github.com/xrrish/mercusuar-langit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mercusuar-langit-dark.jpg"><img src="assets/mercusuar-langit-light.jpg" width="49%" alt="Penjaga Mercusuar Langit: A story game about relighting the islands in the sky"></picture></a>
 </p>
-
-I also built and run [Trenmeter](https://trenmeter.com), an Indonesian technology news site on WordPress with a custom theme and plugin.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools-light.svg" alt="Tools I work with"></picture></h3>
 
