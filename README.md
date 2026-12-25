@@ -9,7 +9,7 @@ I'm the main contributor to ten internal web apps at Yukum Medical Centre, a hos
 
 Below are previews of my own work: an AI chatbot, my website, and the games I make in the evenings. They are personal projects, so the source code is private.
 
-### Selected work
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-selected-work-dark.svg"><img src="assets/h-selected-work-light.svg" alt="Selected work"></picture></h3>
 
 <p align="center">
   <a href="https://github.com/xrrish/harbor-dental-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/harbor-dental-chatbot-dark.jpg"><img src="assets/harbor-dental-chatbot-light.jpg" width="49%" alt="Harbor Dental chatbot: Answers from the clinic’s own information, with sources"></picture></a>
@@ -22,15 +22,17 @@ Below are previews of my own work: an AI chatbot, my website, and the games I ma
 
 I also built and run [Trenmeter](https://trenmeter.com), an Indonesian technology news site on WordPress with a custom theme and plugin.
 
-### Tools I work with
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools-light.svg" alt="Tools I work with"></picture></h3>
 
 **Web** Laravel, Livewire, PHP, JavaScript, HTML, CSS, WordPress<br>
 **Data and AI** PostgreSQL, SQL, Python, chatbots that answer from your own content<br>
 **Servers** Linux, Docker, nginx, Cloudflare<br>
 **Games** Canvas, Web Audio, Three.js, Luau
 
-### Contact
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contact-dark.svg"><img src="assets/h-contact-light.svg" alt="Contact"></picture></h3>
 
 Open to freelance and remote projects.
 
 [harislabs.site](https://harislabs.site) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/harisbayu/) &nbsp;·&nbsp; [Fiverr](https://www.fiverr.com/xrrish)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/laut-dark.svg"><img src="assets/laut-light.svg" width="100%" alt="Woven waves with fish"></picture>
