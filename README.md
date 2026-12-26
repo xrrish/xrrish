@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I'm the main contributor to ten internal web apps at Yukum Medical Centre, a hospital in Lampung. Staff use seven of them every day. They are built with Laravel, Livewire and PostgreSQL using AI-assisted development. That code belongs to the hospital, so it isn't here.
+I work in IT support at Yukum Medical Centre, a hospital in Lampung, where I'm also the main contributor to ten internal web apps. Staff use seven of them every day. They are built with Laravel, Livewire and PostgreSQL using AI-assisted development. I built the original AppSheet versions of six of them, then helped rebuild them in Laravel. That code belongs to the hospital, so it isn't here.
 
 Below are previews of my own work: a booking site for a nail studio, a news site, an AI chatbot, my website, and the games I make in the evenings. They are personal projects, so the source code is private.
 
@@ -24,9 +24,12 @@ Below are previews of my own work: a booking site for a nail studio, a news site
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools-light.svg" alt="Tools I work with"></picture></h3>
 
-**Web** Laravel, Livewire, PHP, JavaScript, HTML, CSS, WordPress<br>
-**Data and AI** PostgreSQL, SQL, Python, chatbots that answer from your own content<br>
+**Web** Laravel, Livewire, PHP, JavaScript, HTML, CSS, WordPress, React, Git<br>
+**Databases** PostgreSQL, MariaDB, SQL<br>
+**AI and automation** Python, AppSheet, AI agents, chatbots that answer from your own content<br>
 **Servers** Linux, Docker, nginx, Cloudflare<br>
+**IT support** end-user support, hardware and printers, networks and Wi-Fi, device setup<br>
+**Design** UI/UX, Figma, Adobe XD, Photoshop<br>
 **Games** Canvas, Web Audio, Three.js, Luau
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contact-dark.svg"><img src="assets/h-contact-light.svg" alt="Contact"></picture></h3>
