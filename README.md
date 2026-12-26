@@ -1,7 +1,7 @@
 <a href="https://harislabs.site">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Haris Bayu, web and AI developer in Lampung, Indonesia. A woven red ship, after Lampung's ship cloths, carries a hospital and a food stall.">
+    <img src="assets/banner-light.svg" width="100%" alt="Haris Bayu, web developer and IT support specialist in Lampung, Indonesia. A woven red ship, after Lampung's ship cloths, carries a hospital and a food stall.">
   </picture>
 </a>
 
