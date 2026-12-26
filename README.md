@@ -1,11 +1,11 @@
 <a href="https://harislabs.site">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Haris Bayu, web developer and IT support specialist in Lampung, Indonesia. A woven red ship, after Lampung's ship cloths, carries a hospital and a food stall.">
+    <img src="assets/banner-light.svg" width="100%" alt="Haris Bayu, web and AI developer and IT support specialist in Lampung, Indonesia. A woven red ship, after Lampung's ship cloths, carries a hospital and a food stall.">
   </picture>
 </a>
 
-I work in IT support at Yukum Medical Centre, a hospital in Lampung, where I'm also the main contributor to ten internal web apps. Staff use seven of them every day. They are built with Laravel, Livewire and PostgreSQL using AI-assisted development. I built the original AppSheet versions of six of them, then helped rebuild them in Laravel. That code belongs to the hospital, so it isn't here.
+I'm a web and AI developer. I work in IT support at Yukum Medical Centre, a hospital in Lampung, where I'm the main contributor to ten internal web apps. Staff use seven of them every day. They are built with Laravel, Livewire and PostgreSQL using AI-assisted development. I built the original AppSheet versions of six of them, then helped rebuild them as full progressive web apps (PWA) in Laravel. That code belongs to the hospital, so it isn't here.
 
 Below are previews of my own work: a booking site for a nail studio, a news site, an AI chatbot, my website, and the games I make in the evenings. They are personal projects, so the source code is private.
 
@@ -24,7 +24,7 @@ Below are previews of my own work: a booking site for a nail studio, a news site
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools-light.svg" alt="Tools I work with"></picture></h3>
 
-**Web** Laravel, Livewire, PHP, JavaScript, HTML, CSS, WordPress, React, Git<br>
+**Web** Laravel, Livewire, PHP, JavaScript, PWA, HTML, CSS, WordPress, React, Git<br>
 **Databases** PostgreSQL, MariaDB, SQL<br>
 **AI and automation** Python, AppSheet, AI agents, chatbots that answer from your own content<br>
 **Servers** Linux, Docker, nginx, Cloudflare<br>
